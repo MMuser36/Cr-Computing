@@ -1,11 +1,13 @@
 #!/bin/bash
 
-# AI Tool Used: Claude / ChatGPT
-# Purpose: Added file existence check and input validation logic.
+# AI Tool Used: Gemini (week 5) - added file existence check and input validation
+# AI Tool Used: Claude Opus 5.5 (Anthropic), 8 Dec 2026 - helped me find and fix the path bug
 # Documentation: Recorded in ai-collaboration-log.md
 
-PYTHON_SCRIPT="process_data.py"
-LOG_FILE="execution.log"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(dirname "$SCRIPT_DIR")"
+PYTHON_SCRIPT="$REPO_ROOT/Python/process_data.py"
+LOG_FILE="$REPO_ROOT/execution.log"
 
 echo "=== System Automation Pipeline ==="
 
